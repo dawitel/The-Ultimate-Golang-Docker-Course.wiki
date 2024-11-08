@@ -1,8 +1,4 @@
-Here’s the revised **Wiki** structure for your **Ultimate Go + Docker Course** with the updated modules, lessons, and final project suggestions based on the provided course overview:
-
----
-
-### **Wiki Structure**
+The course
 
 1. **[Course Overview](#course-overview)**
 2. **[Module 1: Course Introduction and Setup](#module-1-course-introduction-and-setup)**
